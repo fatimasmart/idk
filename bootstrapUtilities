@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Bootstrap Jumbotron</title>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+        
+        
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js">
+
+        </script>
+    </head>
+
+
+    <body styles="text-align:center;">
+        <div class="Jumbotron-fluid">
+            <div class="conatiner">
+                <h1 style="container">
+                </h1>
+
+                <p>Codingal will help you to fall in love with coding</p>
+            </div>
+        </div>
+
+        <div class="container mt-3">
+            <button type="button" class="btn btn-primary">Primary</button>
+            <button type="button" class="btn btn-secondary">Secondary</button>
+            <button type="button" class="btn btn-success">Success</button>
+            <button type="button" class="btn btn-warning">Warning</button>
+            <button type="button" class="btn btn-danger">Danger</button>
+        </div>
+    </body>
+</html>
